@@ -2,7 +2,9 @@
 
 > [!NOTE]
 > This project is archived and no longer maintained. Most of the idea behind it has moved to
-> [qwertty](https://github.com/joshka/qwertty) for now.
+> [qwertty](https://github.com/joshka/qwertty) for now. See also
+> [uncurses](https://github.com/aymanbagabas/uncurses) and
+> [crossterm](https://github.com/crossterm-rs/crossterm).
 
 A prototype fully asynchronous TTY library for Rust.
 
