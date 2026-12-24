@@ -1,5 +1,9 @@
 # async-tty crate
 
+> [!NOTE]
+> This project is archived and no longer maintained. Most of the idea behind it has moved to
+> [qwertty](https://github.com/joshka/qwertty) for now.
+
 A prototype fully asynchronous TTY library for Rust.
 
 Other libraries that do async IO on the TTY have some compromises:
